@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentación del Proyecto</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #334155;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 5px solid #2563eb;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            color: #2563eb;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+            background-color: #1e293b;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>📖 Documentación Técnica</h1>
+        <p>Práctica RA3: Publicación de sitios estáticos</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>1. Introducción al Proyecto</h2>
+            <p>Este sitio web sirve como demostración técnica para la publicación de contenido estático utilizando la infraestructura de <strong>GitHub Pages</strong>. Todo el contenido está servido directamente desde el repositorio original.</p>
+        </section>
+
+        <section class="card">
+            <h2>2. Estructura de Archivos</h2>
+            <p>El proyecto mantiene una estructura simple para garantizar un despliegue rápido:</p>
+            <ul>
+                <li><code>index.html</code>: Contiene el marcado semántico y el contenido principal.</li>
+                <li><strong>Estilos CSS:</strong> Integrados dentro de la etiqueta <code>&lt;style&gt;</code> para optimizar la carga en un solo archivo.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desarrollado por Raul Paramio Sanzo</p>
+    </footer>
+
+</body>
+</html>
